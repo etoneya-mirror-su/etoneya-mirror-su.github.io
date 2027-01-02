@@ -55,42 +55,42 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0282 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0281 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 38.150.35.70
   port: 8444
   cipher: 2022-blake3-aes-128-gcm
   password: GzDq2RhPrmHZZfKXYXntzw==
   udp: true
-- name: '0346 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0345 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.129.133.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0387 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0386 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.43.206.153
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0392 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0391 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.43.206.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0439 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0438 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 192.220.75.91
   port: 23443
   cipher: 2022-blake3-aes-256-gcm
   password: S5IuV0Pnp/NFI3XV8gtmKvCjYCGML9cTTrZiWXNN0bY=
   udp: true
-- name: '0504 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0503 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.43.192.63
   port: 19999
@@ -111,49 +111,56 @@ proxies:
   cipher: 2022-blake3-aes-128-gcm
   password: ZEXY2Jahagw2U08uUVxFcA==
   udp: true
-- name: '0698 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0675 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: ss
+  server: 153.70.230.248
+  port: 24443
+  cipher: chacha20-ietf-poly1305
+  password: hWp4-NxFrsTSwCDOiXT8UebX7EseHZA_
+  udp: true
+- name: '0699 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 104.247.222.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0710 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0712 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 186.244.210.86
   port: 443
   cipher: chacha20-ietf-poly1305
   password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
   udp: true
-- name: '0798 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0801 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.43.192.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0805 | 🇯🇵 Japan | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0808 | 🇯🇵 Japan | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 64.176.58.253
   port: 8444
   cipher: 2022-blake3-aes-128-gcm
   password: VIJ+wuvgdM65pBsmgo4DzA==
   udp: true
-- name: '0807 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0810 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 216.36.88.142
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: FDHycOG4EDwzzG2x
   udp: true
-- name: '0874 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0877 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.43.192.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0883 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0886 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 216.167.19.72
   port: 2053
@@ -251,21 +258,22 @@ proxy-groups:
   - '0089 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   - '0168 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   - '0187 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0282 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0346 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0387 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0392 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0439 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0504 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0281 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0345 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0386 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0391 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0438 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0503 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   - '0571 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
   - '0592 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0698 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0710 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0798 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0805 | 🇯🇵 Japan | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0807 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0874 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0883 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0675 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0699 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0712 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0801 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0808 | 🇯🇵 Japan | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0810 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0877 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0886 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
